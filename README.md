@@ -1,6 +1,6 @@
 # 青岛知识岛
 
-面向小学一至六年级的语文、数学、英语学习游戏。当前版本 **v1.4.0**，支持上下册、教材进度设置、五题闯关、成长报告与休息提醒。学习数据保存在用户浏览器中，无需注册或安装数据库。
+面向小学一至六年级的语文、数学、英语学习游戏。当前版本 **v1.4.1**，支持上下册、教材进度设置、五题闯关、成长报告与休息提醒。学习数据保存在用户浏览器中，无需注册或安装数据库。
 
 - **在线使用**：[https://lvstudy.onrender.com](https://lvstudy.onrender.com)
 - **源码仓库**：[zhouweek/lvstudy](https://github.com/zhouweek/lvstudy)
@@ -23,6 +23,7 @@
 | 家长设置 | 修改教材名称、编辑／新增／排序／删除课时，设置各科进度及连续学习时长 |
 | 数据管理 | 自动本地保存、JSON备份导出与导入、清除记录、重置学习数据 |
 | 防沉迷 | 默认连续使用30分钟后锁定休息5分钟，可调整为15／20／30分钟，支持主动休息 |
+| iPad适配 | 竖屏顶部导航、横屏侧栏、16px触控输入、Safari可视区域避让与键盘快捷操作 |
 
 ### 第一次使用
 
@@ -43,6 +44,14 @@
 拼音小邮差支持声母／韵母分类、简单拼读、整体认读音节、四声辨认和标调选择。采用看卡片作答，不直接用中文语音系统朗读拉丁字母；读音请由家长示范，不进行录音或发音评分。
 
 ## 2. 教材数据与适用范围
+
+### iPad Safari使用
+
+iPad可直接打开公网网站。平板宽度不超过1024px时采用顶部导航，较宽横屏保留侧栏；横竖屏切换不会提交或清空正在编辑的内容。输入框字号至少16px，保留用户缩放能力，并使用安全区域和动态视口约束底部栏、弹窗。
+
+检测到软键盘缩小可视区域后，会暂时隐藏底部计时栏、滚动露出输入框，并显示「完成输入／保存设置」或游戏中的「检查答案」。隐藏计时栏不暂停或重置防沉迷计时。页面底部增加滚动空间，长文本框限制在可视区域内；关闭键盘后恢复正常布局。
+
+WebKit测试模拟可视区域resize／scroll事件，不能代替iPad真机系统键盘。浮动键盘未必触发可视区域变化，其遮挡位置无法可靠自动判断；仍需真机检查浮动键盘、系统工具栏和实际安全区表现。详细验收见 [iPad专项报告](docs/test-ipad-report.md)。
 
 已内置一至六年级上下册三科共 **36册、741条目录**：
 
@@ -104,6 +113,7 @@ lvstudy/
 │   ├── types.ts                # 学习状态、课时、题目和记录的数据类型
 │   ├── core.ts                 # 校验、年级档案、练习范围、成绩及防沉迷规则
 │   ├── db.ts                   # IndexedDB读写事务与跨标签共享状态
+│   ├── useViewport.ts          # Safari可视区域、输入避让和键盘状态
 │   ├── curriculum.ts           # 知识点、题目生成和五题组卷
 │   ├── textbooks.ts            # 全册目录组合、来源查询及旧数据升级
 │   ├── catalog-content.ts      # 语文／数学各册目录
@@ -312,7 +322,18 @@ npm test
 npx playwright test
 ~~~
 
-需要本机已安装Chrome。Playwright使用隔离浏览器环境，不污染普通Chrome中的学习记录。截图保存在docs/evidence和docs/pinyin-evidence，测试报告与trace输出到/tmp。
+需要本机已安装Chrome；常规回归可执行npx playwright test --project=chrome。Playwright使用隔离浏览器环境，不污染普通Chrome中的学习记录。截图保存在docs/evidence、docs/pinyin-evidence和docs/ipad-evidence，测试报告与trace输出到/tmp。
+
+iPad WebKit专项需要先安装测试内核：
+
+~~~sh
+npx playwright install webkit
+npx playwright test --project=ipad-webkit
+~~~
+
+该专项使用独立临时WebKit用户数据目录；模拟iPad触控、横竖屏和键盘引起的可视视口变化，不会在产品中增加测试开关。
+
+在Mac受限沙箱中，WebKit仍可能尝试初始化全局系统缓存。当前专项日志中6个WebKit场景通过，但环境报告了该缓存写入限制；限制详情见专项报告，不将模拟结果表述为iPad真机验收。
 
 公网验收无需启动本机服务：
 
@@ -381,3 +402,4 @@ IndexedDB按浏览器和网站来源隔离，不是云同步。使用家长设�
 | [拼音验收](docs/test-pinyin-report.md) | v1.4拼音功能与数据升级 |
 | [Render配置说明](docs/render-deployment.md) | 部署参数和本地数据迁移 |
 | [公网发布记录](docs/render-release.md) | 实际部署、测试和截图 |
+| [iPad专项报告](docs/test-ipad-report.md) | v1.4.1横竖屏、分屏、可视区域与键盘验证 |

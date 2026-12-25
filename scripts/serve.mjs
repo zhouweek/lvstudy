@@ -55,7 +55,7 @@ const server = http.createServer((req, res) => {
     res.end(
       JSON.stringify({
         app: 'qingdao-knowledge-island',
-        version: '1.4.0',
+        version: '1.4.1',
         identity,
         build: createHash('sha256')
           .update(readFileSync(resolve(root, 'index.html')))

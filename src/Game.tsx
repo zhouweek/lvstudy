@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { assess } from './core';
 import { SKILL_LABEL, SUBJECT_LABEL } from './curriculum';
 import { Icon } from './Icons';
+import { finishInput } from './useViewport';
 import type { Question } from './types';
 
 export function Game({
@@ -353,6 +354,24 @@ export function Game({
             </button>
           )}
         </div>
+      </div>
+      <div
+        className="keyboard-toolbar"
+        role="toolbar"
+        aria-label="输入操作"
+        onPointerDown={(e) => e.preventDefault()}
+      >
+        <button className="secondary" type="button" onClick={finishInput}>
+          完成输入
+        </button>
+        <button
+          className="primary"
+          type="button"
+          disabled={busy || correct}
+          onClick={() => void submit()}
+        >
+          检查答案
+        </button>
       </div>
       <p className="gentle-note">不着急，慢慢想。用提示也能学到新知识。</p>
     </section>

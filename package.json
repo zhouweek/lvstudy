@@ -1,6 +1,6 @@
 {
   "name": "qingdao-learning-island",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "private": true,
   "type": "module",
   "description": "React 小学一至六年级单机学习游戏，IndexedDB 本地数据",

@@ -30,6 +30,7 @@ import { Harbor, Icon, Ring, SubjectArt } from './Icons';
 import { Modal } from './Modal';
 import { Parent } from './Parent';
 import { TextbookInfo } from './TextbookInfo';
+import { useViewport } from './useViewport';
 import type { Grade, HealthState, LearningState, Mode, Question, Subject } from './types';
 
 type Page = 'home' | 'explore' | 'report' | 'parent';
@@ -44,6 +45,7 @@ const NAV: { id: Page; title: string; icon: string }[] = [
 ];
 
 export default function App() {
+  useViewport();
   const [learning, setLearning] = useState<LearningState | null>(null),
     [health, setHealth] = useState<HealthState | null>(null);
   const [page, setPage] = useState<Page>('home'),
@@ -343,7 +345,7 @@ export default function App() {
           <span className="local-note">
             <span /> 数据仅保存在本机
           </span>
-          <small className="version">知识岛 v1.4 · 一至六年级</small>
+          <small className="version">知识岛 v1.4.1 · 一至六年级</small>
         </div>
       </aside>
       <div className="main-shell">

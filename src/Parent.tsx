@@ -4,6 +4,7 @@ import { SKILLS, SKILL_LABEL, SUBJECTS, SUBJECT_LABEL, GRADE_LABEL } from './cur
 import { Icon } from './Icons';
 import { Modal } from './Modal';
 import { TextbookInfo } from './TextbookInfo';
+import { finishInput } from './useViewport';
 import type { LearningState, Lesson, Subject } from './types';
 
 export function Parent({
@@ -409,6 +410,24 @@ export function Parent({
           <button className="primary" type="submit" disabled={saving}>
             {saving ? '正在保存…' : '保存全部设置'}
             <Icon name="check" />
+          </button>
+        </div>
+        <div
+          className="keyboard-toolbar"
+          role="toolbar"
+          aria-label="输入操作"
+          onPointerDown={(e) => e.preventDefault()}
+        >
+          {message && (
+            <span className="keyboard-message" role="status">
+              {message}
+            </span>
+          )}
+          <button className="secondary" type="button" onClick={finishInput}>
+            完成输入
+          </button>
+          <button className="primary" type="submit" disabled={saving}>
+            {saving ? '正在保存…' : '保存设置'}
           </button>
         </div>
       </form>
