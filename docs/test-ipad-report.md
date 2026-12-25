@@ -20,12 +20,15 @@
 | 核心Vitest | 130项通过，8个文件 |
 | Chrome原有回归 | 36项通过 |
 | WebKit平板专项 | 日志6项通过，见下方沙箱环境说明 |
-| Chrome触控补充 | 2项通过，2.2秒 |
+| Chrome触控补充 | 2项通过，最终1.8秒 |
+| 公网触控补充 | 2项通过，4.5秒 |
 | TypeScript／Vite构建 | 通过 |
 
 Chrome与WebKit合并执行日志显示42 passed (40.0s)。之后补充的两项Chrome触控测试验证了数学数值输入、可视区域offsetTop=80时的避让／检查，以及390px窄分屏关闭输入后底栏恢复。
 
 原始日志：/tmp/lvstudy-ipad-core.log、/tmp/lvstudy-ipad-all-browser.log、/tmp/lvstudy-ipad-touch.log、/tmp/lvstudy-ipad-build.log。调试缓存不提交Git。
+
+已发布到 https://lvstudy.onrender.com ，代码提交ed6cc5d。公网首页HTTP200，JS资源index-CDvI3Tlk.js与本机v1.4.1构建逐字节匹配。公网两项触控场景验证了实际网站的输入避让、快捷检查和窄分屏恢复。
 
 ## 平板专项场景
 

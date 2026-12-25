@@ -1,5 +1,11 @@
 # 青岛知识岛Render公网发布记录
 
+## v1.4.1 iPad专项更新
+
+代码提交ed6cc5d，发布地址仍为https://lvstudy.onrender.com。增加横竖屏／分屏布局、触控输入字号、VisualViewport键盘避让、快捷输入操作和短视口弹窗。公网HTTP200，index-CDvI3Tlk.js与本机构建逐字节匹配；公网两项触控场景通过（4.5秒）。详细范围、截图与Safari真机／沙箱限制见 [iPad专项报告](test-ipad-report.md)。
+
+以下为v1.4.0首次发布记录。
+
 发布日期：2026-12-25。应用版本1.4.0。
 
 - 公网地址：https://lvstudy.onrender.com
