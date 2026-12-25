@@ -20,3 +20,5 @@ Render从GitHub拉取源码后安装依赖并构建，部署成功后提供HTTPS
 上传包括源码、教材文件、测试代码、来源文档、截图和历次单机交付包；node_modules、dist、调试日志和系统缓存不入库，Render自行生成dist。
 
 最终部署地址和验证结果见render-release.md。
+
+现已发布：https://lvstudy.onrender.com 。以后main分支更新会触发Render自动构建部署，发布状态可在控制台查看。公网回归可执行`PLAYWRIGHT_BASE_URL=https://lvstudy.onrender.com npx playwright test`。

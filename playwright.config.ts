@@ -11,7 +11,7 @@ export default defineConfig({
     ['html', { outputFolder: '/tmp/qingdao-island-playwright-report', open: 'never' }],
   ],
   use: {
-    baseURL: 'http://127.0.0.1:4173',
+    baseURL: process.env.PLAYWRIGHT_BASE_URL || 'http://127.0.0.1:4173',
     channel: 'chrome',
     viewport: { width: 1440, height: 1000 },
     screenshot: 'only-on-failure',

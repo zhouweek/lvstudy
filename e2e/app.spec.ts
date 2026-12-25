@@ -303,11 +303,12 @@ test('手机和平板布局无横向溢出，大按钮可实际操作', async ({
   await shot(page, '12-home-tablet');
 });
 
-test('成品浏览器运行不请求外网，无页面异常', async ({ page }) => {
+test('成品浏览器运行不请求外部站点，无页面异常', async ({ page, baseURL }) => {
   const external: string[] = [],
     errors: string[] = [];
+  const siteOrigin = new URL(baseURL!).origin;
   page.on('request', (req) => {
-    if (!req.url().startsWith('http://127.0.0.1:4173/')) external.push(req.url());
+    if (new URL(req.url()).origin !== siteOrigin) external.push(req.url());
   });
   page.on('pageerror', (e) => errors.push(e.message));
   await open(page);
