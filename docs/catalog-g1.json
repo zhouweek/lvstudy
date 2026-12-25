@@ -1,0 +1,4049 @@
+[
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "天",
+        "clue": "tiān",
+        "icon": "📖"
+      },
+      {
+        "text": "地",
+        "clue": "dì",
+        "icon": "📖"
+      },
+      {
+        "text": "人",
+        "clue": "rén",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《天地人》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u1-1",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "天地人",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "金",
+        "clue": "jīn",
+        "icon": "📖"
+      },
+      {
+        "text": "木",
+        "clue": "mù",
+        "icon": "📖"
+      },
+      {
+        "text": "水",
+        "clue": "shuǐ",
+        "icon": "📖"
+      },
+      {
+        "text": "火",
+        "clue": "huǒ",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《金木水火土》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u1-2",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "金木水火土",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "口",
+        "clue": "kǒu",
+        "icon": "📖"
+      },
+      {
+        "text": "耳",
+        "clue": "ěr",
+        "icon": "📖"
+      },
+      {
+        "text": "目",
+        "clue": "mù",
+        "icon": "📖"
+      },
+      {
+        "text": "手",
+        "clue": "shǒu",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《口耳目手足》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u1-3",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "口耳目手足",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "日",
+        "clue": "rì",
+        "icon": "📖"
+      },
+      {
+        "text": "月",
+        "clue": "yuè",
+        "icon": "📖"
+      },
+      {
+        "text": "山",
+        "clue": "shān",
+        "icon": "📖"
+      },
+      {
+        "text": "川",
+        "clue": "chuān",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《日月山川》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u1-4",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "日月山川",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地一》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u1-5",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "语文园地一",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《快乐读书吧》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u1-6",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "快乐读书吧",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《a o e》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u2-1",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "a o e",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《i u ü》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u2-2",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "i u ü",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《b p m f》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u2-3",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "b p m f",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《d t n l》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u2-4",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "d t n l",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地二》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u2-5",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "语文园地二",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《g k h》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u3-1",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "g k h",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《j q x》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u3-2",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "j q x",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《z c s》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u3-3",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "z c s",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《zh ch sh r》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u3-4",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "zh ch sh r",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《y w》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u3-5",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "y w",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地三》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u3-6",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "语文园地三",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《ai ei ui》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u4-1",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "ai ei ui",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《ao ou iu》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u4-2",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "ao ou iu",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《ie üe er》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u4-3",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "ie üe er",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《an en in un ün》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u4-4",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "an en in un ün",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《ang eng ing ong》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u4-5",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "ang eng ing ong",
+    "skills": [
+      "pinyin"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地四》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u4-6",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "语文园地四",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "秋",
+        "clue": "qiū",
+        "icon": "📖"
+      },
+      {
+        "text": "天",
+        "clue": "tiān",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《秋天》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u5-1",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "秋天",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "江",
+        "clue": "jiāng",
+        "icon": "📖"
+      },
+      {
+        "text": "南",
+        "clue": "nán",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《江南》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u5-2",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "江南",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "雪",
+        "clue": "xuě",
+        "icon": "📖"
+      },
+      {
+        "text": "地",
+        "clue": "dì",
+        "icon": "📖"
+      },
+      {
+        "text": "里",
+        "clue": "lǐ",
+        "icon": "📖"
+      },
+      {
+        "text": "的",
+        "clue": "de",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《雪地里的小画家》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u5-3",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "雪地里的小画家",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "四",
+        "clue": "sì",
+        "icon": "📖"
+      },
+      {
+        "text": "季",
+        "clue": "jì",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《四季》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u5-4",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "四季",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地五》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u5-5",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "语文园地五",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "对",
+        "clue": "duì",
+        "icon": "📖"
+      },
+      {
+        "text": "韵",
+        "clue": "yùn",
+        "icon": "📖"
+      },
+      {
+        "text": "歌",
+        "clue": "gē",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《对韵歌》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u6-1",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "对韵歌",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "日",
+        "clue": "rì",
+        "icon": "📖"
+      },
+      {
+        "text": "月",
+        "clue": "yuè",
+        "icon": "📖"
+      },
+      {
+        "text": "明",
+        "clue": "míng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《日月明》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u6-2",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "日月明",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "小",
+        "clue": "xiǎo",
+        "icon": "📖"
+      },
+      {
+        "text": "书",
+        "clue": "shū",
+        "icon": "📖"
+      },
+      {
+        "text": "包",
+        "clue": "bāo",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《小书包》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u6-3",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "小书包",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "升",
+        "clue": "shēng",
+        "icon": "📖"
+      },
+      {
+        "text": "国",
+        "clue": "guó",
+        "icon": "📖"
+      },
+      {
+        "text": "旗",
+        "clue": "qí",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《升国旗》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u6-4",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "升国旗",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地六》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u6-5",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "语文园地六",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "小",
+        "clue": "xiǎo",
+        "icon": "📖"
+      },
+      {
+        "text": "的",
+        "clue": "de",
+        "icon": "📖"
+      },
+      {
+        "text": "船",
+        "clue": "chuán",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《小小的船》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u7-1",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "小小的船",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "影",
+        "clue": "yǐng",
+        "icon": "📖"
+      },
+      {
+        "text": "子",
+        "clue": "zi",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《影子》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u7-2",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "影子",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "两",
+        "clue": "liǎng",
+        "icon": "📖"
+      },
+      {
+        "text": "件",
+        "clue": "jiàn",
+        "icon": "📖"
+      },
+      {
+        "text": "宝",
+        "clue": "bǎo",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《两件宝》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u7-3",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "两件宝",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地七》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u7-4",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "语文园地七",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "比",
+        "clue": "bǐ",
+        "icon": "📖"
+      },
+      {
+        "text": "尾",
+        "clue": "wěi",
+        "icon": "📖"
+      },
+      {
+        "text": "巴",
+        "clue": "bā",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《比尾巴》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u8-1",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "比尾巴",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "乌",
+        "clue": "wū",
+        "icon": "📖"
+      },
+      {
+        "text": "鸦",
+        "clue": "yā",
+        "icon": "📖"
+      },
+      {
+        "text": "喝",
+        "clue": "hē",
+        "icon": "📖"
+      },
+      {
+        "text": "水",
+        "clue": "shuǐ",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《乌鸦喝水》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u8-2",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "乌鸦喝水",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "雨",
+        "clue": "yǔ",
+        "icon": "📖"
+      },
+      {
+        "text": "点",
+        "clue": "diǎn",
+        "icon": "📖"
+      },
+      {
+        "text": "儿",
+        "clue": "ér",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《雨点儿》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u8-3",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "雨点儿",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地八》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-上册-u8-4",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "语文园地八",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-1",
+    "subject": "math",
+    "unit": "主题活动",
+    "title": "我的幼儿园",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-2",
+    "subject": "math",
+    "unit": "第一单元",
+    "title": "快乐的课堂——1～5数的认识和加减法",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-3",
+    "subject": "math",
+    "unit": "第二单元",
+    "title": "走进花果山——6～10数的认识和加减法",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-4",
+    "subject": "math",
+    "unit": "第三单元",
+    "title": "创意拼搭——认识立体图形",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-5",
+    "subject": "math",
+    "unit": "智慧广场",
+    "title": "智慧广场",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-6",
+    "subject": "math",
+    "unit": "第四单元",
+    "title": "漂亮的粘贴画——11～20各数的认识",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-7",
+    "subject": "math",
+    "unit": "主题活动",
+    "title": "找找身边的数",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-8",
+    "subject": "math",
+    "unit": "第五单元",
+    "title": "我爱读书——20以内的进位加法",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-9",
+    "subject": "math",
+    "unit": "智慧广场",
+    "title": "智慧广场",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-上册-10",
+    "subject": "math",
+    "unit": "第六单元",
+    "title": "我爱冰雪运动——总复习",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "hello",
+        "clue": "你好",
+        "icon": "🔤"
+      },
+      {
+        "text": "nice",
+        "clue": "美好的",
+        "icon": "🔤"
+      },
+      {
+        "text": "meet",
+        "clue": "遇见",
+        "icon": "🔤"
+      },
+      {
+        "text": "you",
+        "clue": "你",
+        "icon": "🔤"
+      },
+      {
+        "text": "let's",
+        "clue": "让我们",
+        "icon": "🔤"
+      },
+      {
+        "text": "let us",
+        "clue": "让我们",
+        "icon": "🔤"
+      },
+      {
+        "text": "play",
+        "clue": "游戏",
+        "icon": "🔤"
+      },
+      {
+        "text": "I",
+        "clue": "我",
+        "icon": "🔤"
+      },
+      {
+        "text": "am",
+        "clue": "是（用于I）",
+        "icon": "🔤"
+      },
+      {
+        "text": "I’m",
+        "clue": "我是",
+        "icon": "🔤"
+      },
+      {
+        "text": "too",
+        "clue": "也",
+        "icon": "🔤"
+      },
+      {
+        "text": "Miss",
+        "clue": "女士（未婚称呼）",
+        "icon": "🔤"
+      },
+      {
+        "text": "photo",
+        "clue": "相片",
+        "icon": "🔤"
+      },
+      {
+        "text": "how",
+        "clue": "如何",
+        "icon": "🔤"
+      },
+      {
+        "text": "say",
+        "clue": "说",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-上册-1",
+    "subject": "english",
+    "unit": "Unit 1",
+    "title": "Hello!",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "number",
+        "clue": "数",
+        "icon": "🔤"
+      },
+      {
+        "text": "one",
+        "clue": "一(个)",
+        "icon": "🔤"
+      },
+      {
+        "text": "two",
+        "clue": "二",
+        "icon": "🔤"
+      },
+      {
+        "text": "three",
+        "clue": "三",
+        "icon": "🔤"
+      },
+      {
+        "text": "four",
+        "clue": "四",
+        "icon": "🔤"
+      },
+      {
+        "text": "five",
+        "clue": "五",
+        "icon": "🔤"
+      },
+      {
+        "text": "six",
+        "clue": "六",
+        "icon": "🔤"
+      },
+      {
+        "text": "seven",
+        "clue": "七",
+        "icon": "🔤"
+      },
+      {
+        "text": "balloon",
+        "clue": "气球",
+        "icon": "🔤"
+      },
+      {
+        "text": "thank",
+        "clue": "谢意",
+        "icon": "🔤"
+      },
+      {
+        "text": "please",
+        "clue": "请",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-上册-2",
+    "subject": "english",
+    "unit": "Unit 2",
+    "title": "Numbers",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "family",
+        "clue": "家庭",
+        "icon": "🔤"
+      },
+      {
+        "text": "my",
+        "clue": "我的",
+        "icon": "🔤"
+      },
+      {
+        "text": "mum",
+        "clue": "妈妈",
+        "icon": "🔤"
+      },
+      {
+        "text": "dad",
+        "clue": "爸爸",
+        "icon": "🔤"
+      },
+      {
+        "text": "grandpa",
+        "clue": "爷爷；外公",
+        "icon": "🔤"
+      },
+      {
+        "text": "grandma",
+        "clue": "奶奶；外婆",
+        "icon": "🔤"
+      },
+      {
+        "text": "sister",
+        "clue": "姐姐；妹妹",
+        "icon": "🔤"
+      },
+      {
+        "text": "and",
+        "clue": "和",
+        "icon": "🔤"
+      },
+      {
+        "text": "brother",
+        "clue": "哥哥；弟弟",
+        "icon": "🔤"
+      },
+      {
+        "text": "this",
+        "clue": "这",
+        "icon": "🔤"
+      },
+      {
+        "text": "is",
+        "clue": "是（第三人称单数）",
+        "icon": "🔤"
+      },
+      {
+        "text": "love",
+        "clue": "爱",
+        "icon": "🔤"
+      },
+      {
+        "text": "me",
+        "clue": "我",
+        "icon": "🔤"
+      },
+      {
+        "text": "tree",
+        "clue": "树",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-上册-3",
+    "subject": "english",
+    "unit": "Unit 3",
+    "title": "Family",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "classroom",
+        "clue": "教室",
+        "icon": "🔤"
+      },
+      {
+        "text": "what",
+        "clue": "什么",
+        "icon": "🔤"
+      },
+      {
+        "text": "open",
+        "clue": "打开",
+        "icon": "🔤"
+      },
+      {
+        "text": "door",
+        "clue": "门",
+        "icon": "🔤"
+      },
+      {
+        "text": "blackboard",
+        "clue": "黑板",
+        "icon": "🔤"
+      },
+      {
+        "text": "window",
+        "clue": "窗户",
+        "icon": "🔤"
+      },
+      {
+        "text": "desk",
+        "clue": "书桌",
+        "icon": "🔤"
+      },
+      {
+        "text": "chair",
+        "clue": "椅子",
+        "icon": "🔤"
+      },
+      {
+        "text": "it",
+        "clue": "它",
+        "icon": "🔤"
+      },
+      {
+        "text": "big",
+        "clue": "大的",
+        "icon": "🔤"
+      },
+      {
+        "text": "that",
+        "clue": "那",
+        "icon": "🔤"
+      },
+      {
+        "text": "teacher",
+        "clue": "教师",
+        "icon": "🔤"
+      },
+      {
+        "text": "Good job!",
+        "clue": "做得好！",
+        "icon": "🔤"
+      },
+      {
+        "text": "a",
+        "clue": "一个（用于辅音音素前）",
+        "icon": "🔤"
+      },
+      {
+        "text": "an",
+        "clue": "一个（用于元音音素前）",
+        "icon": "🔤"
+      },
+      {
+        "text": "very",
+        "clue": "非常",
+        "icon": "🔤"
+      },
+      {
+        "text": "old",
+        "clue": "年老的；旧的",
+        "icon": "🔤"
+      },
+      {
+        "text": "school",
+        "clue": "学校",
+        "icon": "🔤"
+      },
+      {
+        "text": "look",
+        "clue": "一看",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-上册-4",
+    "subject": "english",
+    "unit": "Unit 4",
+    "title": "My classroom",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "schoolbag",
+        "clue": "书包",
+        "icon": "🔤"
+      },
+      {
+        "text": "pencil case",
+        "clue": "铅笔盒",
+        "icon": "🔤"
+      },
+      {
+        "text": "pencil",
+        "clue": "铅笔",
+        "icon": "🔤"
+      },
+      {
+        "text": "book",
+        "clue": "书",
+        "icon": "🔤"
+      },
+      {
+        "text": "bye",
+        "clue": "再会",
+        "icon": "🔤"
+      },
+      {
+        "text": "goodbye",
+        "clue": "再见",
+        "icon": "🔤"
+      },
+      {
+        "text": "no",
+        "clue": "不",
+        "icon": "🔤"
+      },
+      {
+        "text": "here you are",
+        "clue": "给你",
+        "icon": "🔤"
+      },
+      {
+        "text": "read",
+        "clue": "读",
+        "icon": "🔤"
+      },
+      {
+        "text": "together",
+        "clue": "一起",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-上册-5",
+    "subject": "english",
+    "unit": "Unit 5",
+    "title": "School things",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "上册",
+    "words": [
+      {
+        "text": "colour",
+        "clue": "颜色",
+        "icon": "🔤"
+      },
+      {
+        "text": "red",
+        "clue": "红色",
+        "icon": "🔤"
+      },
+      {
+        "text": "green",
+        "clue": "绿色",
+        "icon": "🔤"
+      },
+      {
+        "text": "blue",
+        "clue": "蓝色",
+        "icon": "🔤"
+      },
+      {
+        "text": "black",
+        "clue": "黑色",
+        "icon": "🔤"
+      },
+      {
+        "text": "white",
+        "clue": "白色",
+        "icon": "🔤"
+      },
+      {
+        "text": "yellow",
+        "clue": "黄色",
+        "icon": "🔤"
+      },
+      {
+        "text": "so",
+        "clue": "如此",
+        "icon": "🔤"
+      },
+      {
+        "text": "many",
+        "clue": "许多",
+        "icon": "🔤"
+      },
+      {
+        "text": "happy",
+        "clue": "快乐的",
+        "icon": "🔤"
+      },
+      {
+        "text": "Chinese New Year",
+        "clue": "春节",
+        "icon": "🔤"
+      },
+      {
+        "text": "stop",
+        "clue": "停止",
+        "icon": "🔤"
+      },
+      {
+        "text": "go",
+        "clue": "去",
+        "icon": "🔤"
+      },
+      {
+        "text": "slow",
+        "clue": "慢的",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-上册-6",
+    "subject": "english",
+    "unit": "Unit 6",
+    "title": "Colours",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "春",
+        "clue": "chūn",
+        "icon": "📖"
+      },
+      {
+        "text": "夏",
+        "clue": "xià",
+        "icon": "📖"
+      },
+      {
+        "text": "秋",
+        "clue": "qiū",
+        "icon": "📖"
+      },
+      {
+        "text": "冬",
+        "clue": "dōng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《春夏秋冬》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u1-1",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "春夏秋冬",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "姓",
+        "clue": "xìng",
+        "icon": "📖"
+      },
+      {
+        "text": "氏",
+        "clue": "shì",
+        "icon": "📖"
+      },
+      {
+        "text": "歌",
+        "clue": "gē",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《姓氏歌》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u1-2",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "姓氏歌",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "小",
+        "clue": "xiǎo",
+        "icon": "📖"
+      },
+      {
+        "text": "青",
+        "clue": "qīng",
+        "icon": "📖"
+      },
+      {
+        "text": "蛙",
+        "clue": "wā",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《小青蛙》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u1-3",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "小青蛙",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "猜",
+        "clue": "cāi",
+        "icon": "📖"
+      },
+      {
+        "text": "字",
+        "clue": "zì",
+        "icon": "📖"
+      },
+      {
+        "text": "谜",
+        "clue": "mí",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《猜字谜》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u1-4",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "猜字谜",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地一》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u1-5",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "语文园地一",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《快乐读书吧》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u1-6",
+    "subject": "chinese",
+    "unit": "第1单元",
+    "title": "快乐读书吧",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "热",
+        "clue": "rè",
+        "icon": "📖"
+      },
+      {
+        "text": "爱",
+        "clue": "ài",
+        "icon": "📖"
+      },
+      {
+        "text": "中",
+        "clue": "zhōng",
+        "icon": "📖"
+      },
+      {
+        "text": "国",
+        "clue": "guó",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《热爱中国共产党》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u2-1",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "热爱中国共产党",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "吃",
+        "clue": "chī",
+        "icon": "📖"
+      },
+      {
+        "text": "水",
+        "clue": "shuǐ",
+        "icon": "📖"
+      },
+      {
+        "text": "不",
+        "clue": "bù",
+        "icon": "📖"
+      },
+      {
+        "text": "忘",
+        "clue": "wàng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《吃水不忘挖井人》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u2-2",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "吃水不忘挖井人",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "我",
+        "clue": "wǒ",
+        "icon": "📖"
+      },
+      {
+        "text": "多",
+        "clue": "duō",
+        "icon": "📖"
+      },
+      {
+        "text": "想",
+        "clue": "xiǎng",
+        "icon": "📖"
+      },
+      {
+        "text": "去",
+        "clue": "qù",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《我多想去看看》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u2-3",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "我多想去看看",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地二》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u2-4",
+    "subject": "chinese",
+    "unit": "第2单元",
+    "title": "语文园地二",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "小",
+        "clue": "xiǎo",
+        "icon": "📖"
+      },
+      {
+        "text": "公",
+        "clue": "gōng",
+        "icon": "📖"
+      },
+      {
+        "text": "鸡",
+        "clue": "jī",
+        "icon": "📖"
+      },
+      {
+        "text": "和",
+        "clue": "hé",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《小公鸡和小鸭子》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u3-1",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "小公鸡和小鸭子",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "树",
+        "clue": "shù",
+        "icon": "📖"
+      },
+      {
+        "text": "和",
+        "clue": "hé",
+        "icon": "📖"
+      },
+      {
+        "text": "喜",
+        "clue": "xǐ",
+        "icon": "📖"
+      },
+      {
+        "text": "鹊",
+        "clue": "què",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《树和喜鹊》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u3-2",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "树和喜鹊",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "怎",
+        "clue": "zěn",
+        "icon": "📖"
+      },
+      {
+        "text": "么",
+        "clue": "me",
+        "icon": "📖"
+      },
+      {
+        "text": "都",
+        "clue": "dōu",
+        "icon": "📖"
+      },
+      {
+        "text": "快",
+        "clue": "kuài",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《怎么都快乐》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u3-3",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "怎么都快乐",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地三》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u3-4",
+    "subject": "chinese",
+    "unit": "第3单元",
+    "title": "语文园地三",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "静",
+        "clue": "jìng",
+        "icon": "📖"
+      },
+      {
+        "text": "夜",
+        "clue": "yè",
+        "icon": "📖"
+      },
+      {
+        "text": "思",
+        "clue": "sī",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《静夜思》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u4-1",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "静夜思",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "夜",
+        "clue": "yè",
+        "icon": "📖"
+      },
+      {
+        "text": "色",
+        "clue": "sè",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《夜色》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u4-2",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "夜色",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "端",
+        "clue": "duān",
+        "icon": "📖"
+      },
+      {
+        "text": "午",
+        "clue": "wǔ",
+        "icon": "📖"
+      },
+      {
+        "text": "粽",
+        "clue": "zòng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《端午粽》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u4-3",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "端午粽",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地四》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u4-4",
+    "subject": "chinese",
+    "unit": "第4单元",
+    "title": "语文园地四",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "动",
+        "clue": "dòng",
+        "icon": "📖"
+      },
+      {
+        "text": "物",
+        "clue": "wù",
+        "icon": "📖"
+      },
+      {
+        "text": "儿",
+        "clue": "ér",
+        "icon": "📖"
+      },
+      {
+        "text": "歌",
+        "clue": "gē",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《动物儿歌》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u5-1",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "动物儿歌",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "古",
+        "clue": "gǔ",
+        "icon": "📖"
+      },
+      {
+        "text": "对",
+        "clue": "duì",
+        "icon": "📖"
+      },
+      {
+        "text": "今",
+        "clue": "jīn",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《古对今》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u5-2",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "古对今",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "操",
+        "clue": "cāo",
+        "icon": "📖"
+      },
+      {
+        "text": "场",
+        "clue": "chǎng",
+        "icon": "📖"
+      },
+      {
+        "text": "上",
+        "clue": "shàng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《操场上》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u5-3",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "操场上",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "人",
+        "clue": "rén",
+        "icon": "📖"
+      },
+      {
+        "text": "之",
+        "clue": "zhī",
+        "icon": "📖"
+      },
+      {
+        "text": "初",
+        "clue": "chū",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《人之初》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u5-4",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "人之初",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地五》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u5-5",
+    "subject": "chinese",
+    "unit": "第5单元",
+    "title": "语文园地五",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "古",
+        "clue": "gǔ",
+        "icon": "📖"
+      },
+      {
+        "text": "诗",
+        "clue": "shī",
+        "icon": "📖"
+      },
+      {
+        "text": "二",
+        "clue": "èr",
+        "icon": "📖"
+      },
+      {
+        "text": "首",
+        "clue": "shǒu",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《古诗二首（池上、小池）》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u6-1",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "古诗二首（池上、小池）",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "浪",
+        "clue": "làng",
+        "icon": "📖"
+      },
+      {
+        "text": "花",
+        "clue": "huā",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《浪花》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u6-2",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "浪花",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "荷",
+        "clue": "hé",
+        "icon": "📖"
+      },
+      {
+        "text": "叶",
+        "clue": "yè",
+        "icon": "📖"
+      },
+      {
+        "text": "圆",
+        "clue": "yuán",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《荷叶圆圆》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u6-3",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "荷叶圆圆",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "要",
+        "clue": "yào",
+        "icon": "📖"
+      },
+      {
+        "text": "下",
+        "clue": "xià",
+        "icon": "📖"
+      },
+      {
+        "text": "雨",
+        "clue": "yǔ",
+        "icon": "📖"
+      },
+      {
+        "text": "了",
+        "clue": "le",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《要下雨了》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u6-4",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "要下雨了",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地六》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u6-5",
+    "subject": "chinese",
+    "unit": "第6单元",
+    "title": "语文园地六",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "文",
+        "clue": "wén",
+        "icon": "📖"
+      },
+      {
+        "text": "具",
+        "clue": "jù",
+        "icon": "📖"
+      },
+      {
+        "text": "的",
+        "clue": "de",
+        "icon": "📖"
+      },
+      {
+        "text": "家",
+        "clue": "jiā",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《文具的家》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u7-1",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "文具的家",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "一",
+        "clue": "yī",
+        "icon": "📖"
+      },
+      {
+        "text": "分",
+        "clue": "fēn",
+        "icon": "📖"
+      },
+      {
+        "text": "钟",
+        "clue": "zhōng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《一分钟》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u7-2",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "一分钟",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "动",
+        "clue": "dòng",
+        "icon": "📖"
+      },
+      {
+        "text": "物",
+        "clue": "wù",
+        "icon": "📖"
+      },
+      {
+        "text": "王",
+        "clue": "wáng",
+        "icon": "📖"
+      },
+      {
+        "text": "国",
+        "clue": "guó",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《动物王国开大会》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u7-3",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "动物王国开大会",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "小",
+        "clue": "xiǎo",
+        "icon": "📖"
+      },
+      {
+        "text": "猴",
+        "clue": "hóu",
+        "icon": "📖"
+      },
+      {
+        "text": "子",
+        "clue": "zi",
+        "icon": "📖"
+      },
+      {
+        "text": "下",
+        "clue": "xià",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《小猴子下山》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u7-4",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "小猴子下山",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地七》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u7-5",
+    "subject": "chinese",
+    "unit": "第7单元",
+    "title": "语文园地七",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "棉",
+        "clue": "mián",
+        "icon": "📖"
+      },
+      {
+        "text": "花",
+        "clue": "huā",
+        "icon": "📖"
+      },
+      {
+        "text": "姑",
+        "clue": "gū",
+        "icon": "📖"
+      },
+      {
+        "text": "娘",
+        "clue": "niáng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《棉花姑娘》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u8-1",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "棉花姑娘",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "咕",
+        "clue": "gū",
+        "icon": "📖"
+      },
+      {
+        "text": "咚",
+        "clue": "dōng",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《咕咚》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u8-2",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "咕咚",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "小",
+        "clue": "xiǎo",
+        "icon": "📖"
+      },
+      {
+        "text": "壁",
+        "clue": "bì",
+        "icon": "📖"
+      },
+      {
+        "text": "虎",
+        "clue": "hǔ",
+        "icon": "📖"
+      },
+      {
+        "text": "借",
+        "clue": "jiè",
+        "icon": "📖"
+      }
+    ],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《小壁虎借尾巴》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u8-3",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "小壁虎借尾巴",
+    "skills": [
+      "characters",
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [
+      [
+        "我",
+        "认真学习",
+        "《语文园地八》"
+      ],
+      [
+        "我们",
+        "一起",
+        "分享学习收获"
+      ]
+    ],
+    "id": "book-g1-cn-下册-u8-4",
+    "subject": "chinese",
+    "unit": "第8单元",
+    "title": "语文园地八",
+    "skills": [
+      "sentences"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-1",
+    "subject": "math",
+    "unit": "第一单元",
+    "title": "逛公园——20以内的退位减法",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-2",
+    "subject": "math",
+    "unit": "第二单元",
+    "title": "丰收了——100以内数的认识",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-3",
+    "subject": "math",
+    "unit": "第三单元",
+    "title": "玩转图形——认识平面图形",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-4",
+    "subject": "math",
+    "unit": "主题活动",
+    "title": "有趣的拼摆",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-5",
+    "subject": "math",
+    "unit": "第四单元",
+    "title": "护绿行动——100以内的加减法（一）",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-6",
+    "subject": "math",
+    "unit": "智慧广场",
+    "title": "智慧广场",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-7",
+    "subject": "math",
+    "unit": "主题活动",
+    "title": "爱心义卖",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-8",
+    "subject": "math",
+    "unit": "第五单元",
+    "title": "海趣——100以内的加减法（二）",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-9",
+    "subject": "math",
+    "unit": "智慧广场",
+    "title": "智慧广场",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [],
+    "sentences": [],
+    "id": "book-g1-math-下册-10",
+    "subject": "math",
+    "unit": "第六单元",
+    "title": "儿童乐园——总复习",
+    "skills": [
+      "concept"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "pet",
+        "clue": "宠物",
+        "icon": "🔤"
+      },
+      {
+        "text": "bird",
+        "clue": "鸟",
+        "icon": "🔤"
+      },
+      {
+        "text": "dog",
+        "clue": "狗",
+        "icon": "🔤"
+      },
+      {
+        "text": "cat",
+        "clue": "猫",
+        "icon": "🔤"
+      },
+      {
+        "text": "fish",
+        "clue": "鱼",
+        "icon": "🔤"
+      },
+      {
+        "text": "rabbit",
+        "clue": "兔子",
+        "icon": "🔤"
+      },
+      {
+        "text": "friend",
+        "clue": "朋友",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-下册-1",
+    "subject": "english",
+    "unit": "Unit 1",
+    "title": "Pets",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "animal",
+        "clue": "动物",
+        "icon": "🔤"
+      },
+      {
+        "text": "they",
+        "clue": "他们",
+        "icon": "🔤"
+      },
+      {
+        "text": "welcome",
+        "clue": "欢迎",
+        "icon": "🔤"
+      },
+      {
+        "text": "zoo",
+        "clue": "动物园",
+        "icon": "🔤"
+      },
+      {
+        "text": "tiger",
+        "clue": "老虎",
+        "icon": "🔤"
+      },
+      {
+        "text": "lion",
+        "clue": "狮子",
+        "icon": "🔤"
+      },
+      {
+        "text": "bear",
+        "clue": "熊",
+        "icon": "🔤"
+      },
+      {
+        "text": "monkey",
+        "clue": "猴子",
+        "icon": "🔤"
+      },
+      {
+        "text": "panda",
+        "clue": "大熊猫",
+        "icon": "🔤"
+      },
+      {
+        "text": "cute",
+        "clue": "可爱的",
+        "icon": "🔤"
+      },
+      {
+        "text": "picture",
+        "clue": "图画",
+        "icon": "🔤"
+      },
+      {
+        "text": "which",
+        "clue": "哪一个",
+        "icon": "🔤"
+      },
+      {
+        "text": "from",
+        "clue": "从",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-下册-2",
+    "subject": "english",
+    "unit": "Unit 2",
+    "title": "Animals",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "face",
+        "clue": "脸",
+        "icon": "🔤"
+      },
+      {
+        "text": "eye",
+        "clue": "眼睛",
+        "icon": "🔤"
+      },
+      {
+        "text": "ear",
+        "clue": "耳朵",
+        "icon": "🔤"
+      },
+      {
+        "text": "nose",
+        "clue": "鼻子",
+        "icon": "🔤"
+      },
+      {
+        "text": "mouth",
+        "clue": "嘴",
+        "icon": "🔤"
+      },
+      {
+        "text": "we",
+        "clue": "我们",
+        "icon": "🔤"
+      },
+      {
+        "text": "twin",
+        "clue": "双胞胎中一人",
+        "icon": "🔤"
+      },
+      {
+        "text": "have",
+        "clue": "有",
+        "icon": "🔤"
+      },
+      {
+        "text": "small",
+        "clue": "小的",
+        "icon": "🔤"
+      },
+      {
+        "text": "same",
+        "clue": "相同的",
+        "icon": "🔤"
+      },
+      {
+        "text": "know",
+        "clue": "知道",
+        "icon": "🔤"
+      },
+      {
+        "text": "now",
+        "clue": "现在",
+        "icon": "🔤"
+      },
+      {
+        "text": "long",
+        "clue": "长的",
+        "icon": "🔤"
+      },
+      {
+        "text": "hair",
+        "clue": "头发",
+        "icon": "🔤"
+      },
+      {
+        "text": "short",
+        "clue": "短的",
+        "icon": "🔤"
+      },
+      {
+        "text": "different",
+        "clue": "不同的",
+        "icon": "🔤"
+      },
+      {
+        "text": "touch",
+        "clue": "触摸",
+        "icon": "🔤"
+      },
+      {
+        "text": "your",
+        "clue": "你的",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-下册-3",
+    "subject": "english",
+    "unit": "Unit 3",
+    "title": "Face",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "body",
+        "clue": "身体",
+        "icon": "🔤"
+      },
+      {
+        "text": "come on",
+        "clue": "加油",
+        "icon": "🔤"
+      },
+      {
+        "text": "boy",
+        "clue": "男孩",
+        "icon": "🔤"
+      },
+      {
+        "text": "girl",
+        "clue": "女孩",
+        "icon": "🔤"
+      },
+      {
+        "text": "rock",
+        "clue": "岩石",
+        "icon": "🔤"
+      },
+      {
+        "text": "move",
+        "clue": "移动",
+        "icon": "🔤"
+      },
+      {
+        "text": "head",
+        "clue": "头",
+        "icon": "🔤"
+      },
+      {
+        "text": "hand",
+        "clue": "手",
+        "icon": "🔤"
+      },
+      {
+        "text": "arm",
+        "clue": "手臂",
+        "icon": "🔤"
+      },
+      {
+        "text": "leg",
+        "clue": "腿",
+        "icon": "🔤"
+      },
+      {
+        "text": "foot",
+        "clue": "脚",
+        "icon": "🔤"
+      },
+      {
+        "text": "robot",
+        "clue": "机械人",
+        "icon": "🔤"
+      },
+      {
+        "text": "cool",
+        "clue": "凉爽的；酷的",
+        "icon": "🔤"
+      },
+      {
+        "text": "monster",
+        "clue": "怪物",
+        "icon": "🔤"
+      },
+      {
+        "text": "aunt",
+        "clue": "阿姨",
+        "icon": "🔤"
+      },
+      {
+        "text": "her",
+        "clue": "她的",
+        "icon": "🔤"
+      },
+      {
+        "text": "part",
+        "clue": "部分",
+        "icon": "🔤"
+      },
+      {
+        "text": "toy",
+        "clue": "玩具",
+        "icon": "🔤"
+      },
+      {
+        "text": "his",
+        "clue": "他的",
+        "icon": "🔤"
+      },
+      {
+        "text": "name",
+        "clue": "名字",
+        "icon": "🔤"
+      },
+      {
+        "text": "he",
+        "clue": "他",
+        "icon": "🔤"
+      },
+      {
+        "text": "swim",
+        "clue": "游泳",
+        "icon": "🔤"
+      },
+      {
+        "text": "fast",
+        "clue": "快速的",
+        "icon": "🔤"
+      },
+      {
+        "text": "she",
+        "clue": "她",
+        "icon": "🔤"
+      },
+      {
+        "text": "run",
+        "clue": "跑",
+        "icon": "🔤"
+      },
+      {
+        "text": "strong",
+        "clue": "强壮的",
+        "icon": "🔤"
+      },
+      {
+        "text": "basketball",
+        "clue": "篮球",
+        "icon": "🔤"
+      },
+      {
+        "text": "well",
+        "clue": "好；健康的",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-下册-4",
+    "subject": "english",
+    "unit": "Unit 4",
+    "title": "Body",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "home",
+        "clue": "家",
+        "icon": "🔤"
+      },
+      {
+        "text": "bed",
+        "clue": "床",
+        "icon": "🔤"
+      },
+      {
+        "text": "table",
+        "clue": "桌子",
+        "icon": "🔤"
+      },
+      {
+        "text": "sofa",
+        "clue": "沙发",
+        "icon": "🔤"
+      },
+      {
+        "text": "room",
+        "clue": "房间",
+        "icon": "🔤"
+      },
+      {
+        "text": "sit down",
+        "clue": "坐下",
+        "icon": "🔤"
+      },
+      {
+        "text": "next",
+        "clue": "下一个",
+        "icon": "🔤"
+      },
+      {
+        "text": "day",
+        "clue": "天",
+        "icon": "🔤"
+      },
+      {
+        "text": "clean",
+        "clue": "干净的",
+        "icon": "🔤"
+      },
+      {
+        "text": "tidy",
+        "clue": "整洁的",
+        "icon": "🔤"
+      },
+      {
+        "text": "OK",
+        "clue": "好",
+        "icon": "🔤"
+      },
+      {
+        "text": "amazing",
+        "clue": "令人惊异的",
+        "icon": "🔤"
+      },
+      {
+        "text": "snow",
+        "clue": "雪",
+        "icon": "🔤"
+      },
+      {
+        "text": "house",
+        "clue": "房子",
+        "icon": "🔤"
+      },
+      {
+        "text": "tall",
+        "clue": "高的",
+        "icon": "🔤"
+      },
+      {
+        "text": "live",
+        "clue": "居住",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-下册-5",
+    "subject": "english",
+    "unit": "Unit 5",
+    "title": "My home",
+    "skills": [
+      "words"
+    ]
+  },
+  {
+    "grade": 1,
+    "term": "下册",
+    "words": [
+      {
+        "text": "time",
+        "clue": "时间",
+        "icon": "🔤"
+      },
+      {
+        "text": "tell",
+        "clue": "告诉",
+        "icon": "🔤"
+      },
+      {
+        "text": "Mr",
+        "clue": "先生",
+        "icon": "🔤"
+      },
+      {
+        "text": "wolf",
+        "clue": "狼",
+        "icon": "🔤"
+      },
+      {
+        "text": "eight",
+        "clue": "八",
+        "icon": "🔤"
+      },
+      {
+        "text": "nine",
+        "clue": "九",
+        "icon": "🔤"
+      },
+      {
+        "text": "ten",
+        "clue": "十",
+        "icon": "🔤"
+      },
+      {
+        "text": "eleven",
+        "clue": "十一",
+        "icon": "🔤"
+      },
+      {
+        "text": "twelve",
+        "clue": "十二",
+        "icon": "🔤"
+      },
+      {
+        "text": "birthday",
+        "clue": "生日",
+        "icon": "🔤"
+      },
+      {
+        "text": "lunch",
+        "clue": "午餐",
+        "icon": "🔤"
+      },
+      {
+        "text": "not",
+        "clue": "不",
+        "icon": "🔤"
+      },
+      {
+        "text": "yet",
+        "clue": "还",
+        "icon": "🔤"
+      },
+      {
+        "text": "busy",
+        "clue": "忙碌的",
+        "icon": "🔤"
+      },
+      {
+        "text": "clock",
+        "clue": "时钟",
+        "icon": "🔤"
+      }
+    ],
+    "sentences": [],
+    "id": "book-g1-en-下册-6",
+    "subject": "english",
+    "unit": "Unit 6",
+    "title": "Time",
+    "skills": [
+      "words"
+    ]
+  }
+]

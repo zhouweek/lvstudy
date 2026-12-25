@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-25",
+  "source": "抗遗忘单词表公开页面：直接提取 cp-word 文本",
+  "units": [
+    {"unit": 1, "url": "https://word.threeher.cn/books/78346f0d6cbd9357/unit-1/", "words": ["feeling", "sad", "angry", "tired", "hungry", "fun", "show", "turn", "apple", "o'clock", "want", "for", "dinner"]},
+    {"unit": 2, "url": "https://word.threeher.cn/books/78346f0d6cbd9357/unit-2/", "words": ["eat", "banana", "yummy", "rice", "noodle", "milk", "bread", "like", "but", "food", "us", "cake", "sweet", "ice cream"]},
+    {"unit": 3, "url": "https://word.threeher.cn/books/78346f0d6cbd9357/unit-3/", "words": ["weather", "windy", "snowy", "rainy", "sunny", "worry", "wait", "later", "egg", "other", "in"]},
+    {"unit": 4, "url": "https://word.threeher.cn/books/78346f0d6cbd9357/unit-4/", "words": ["spring", "summer", "autumn", "winter", "season", "year", "lots of", "make", "some", "hat"]},
+    {"unit": 5, "url": "https://word.threeher.cn/books/78346f0d6cbd9357/unit-5/", "words": ["clothes", "shirt", "skirt", "coat", "shoe", "put", "them", "sun", "sit", "jump", "favourite"]},
+    {"unit": 6, "url": "https://word.threeher.cn/books/78346f0d6cbd9357/unit-6/", "words": ["holiday", "paper-cut", "up", "lucky", "kite", "card"]}
+  ]
+}

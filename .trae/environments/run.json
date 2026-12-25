@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "defaultActionId": "knowledge-island",
+  "actions": [
+    {
+      "id": "knowledge-island",
+      "name": "青岛知识岛（本地单机）",
+      "command": "node scripts/serve.mjs",
+      "cwd": ".",
+      "background": true,
+      "source": "agent",
+      "readiness": {
+        "outputPatterns": ["青岛知识岛已启动", "青岛知识岛已在运行"],
+        "timeoutMs": 10000
+      },
+      "open": { "type": "preview", "url": "http://127.0.0.1:4173" }
+    }
+  ]
+}
